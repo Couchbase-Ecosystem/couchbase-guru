@@ -6,7 +6,7 @@ Thanks for your interest in contributing! This guide covers development setup an
 
 ### Prerequisites
 
-- **Python 3.10+**
+- **Python 3.11+**
 - **[uv](https://docs.astral.sh/uv/)** — package and environment manager
 - **Git**
 

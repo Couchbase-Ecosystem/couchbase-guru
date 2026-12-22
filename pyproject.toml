@@ -3,7 +3,7 @@ name = "couchbase-guru"
 version = "0.1.0"
 description = "Couchbase Guru MCP Server - search Couchbase documentation from your MCP client."
 readme = "README.md"
-requires-python = ">=3.10,<3.15"
+requires-python = ">=3.11,<3.15"
 license = "Apache-2.0"
 authors = [
     { name="Developer Experience & Ecosystem Team", email="devadvocates@couchbase.com" },
@@ -42,7 +42,7 @@ dev = [
 [tool.ruff]
 # Set the line length to match Black's default
 line-length = 88
-target-version = "py310"
+target-version = "py311"
 
 # Include and exclude patterns
 include = ["src/**/*.py", "*.py"]
